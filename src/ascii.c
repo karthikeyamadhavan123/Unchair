@@ -8,6 +8,8 @@
 
 #include "ascii.h"
 
+//Maps characters to brightness
+
 static char MapCharacters(double b)
 {
     if (b <= 25)
